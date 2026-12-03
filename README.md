@@ -22,6 +22,7 @@
   <img alt="Python 3.10 through 3.12" src="https://img.shields.io/badge/Python-3.10--3.12-3776AB?logo=python&logoColor=white">
   <img alt="Physical Pixel tested" src="https://img.shields.io/badge/physical%20Pixel-tested-30D158">
   <a href="LICENSE"><img alt="Apache License 2.0" src="https://img.shields.io/badge/license-Apache--2.0-5E5CE6"></a>
+  <a href="https://discord.gg/xwHfUD2bxW"><img alt="Join the Discord" src="https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?logo=discord&amp;logoColor=white"></a>
 </p>
 
 Open Mobile TTS is a local-first workspace for reading, writing, listening, and
@@ -341,6 +342,7 @@ private logs, and signing material are intentionally excluded from Git.
 
 ## Contributing and support
 
+- Ask questions and share feedback on [Discord](https://discord.gg/xwHfUD2bxW).
 - Read the [contributing guide](CONTRIBUTING.md) before changing code or models.
 - Use the [structured issue templates](https://github.com/chrissotraidis/openmobiletts/issues/new/choose) for reproducible defects and feature proposals.
 - Report security issues through the process in [SECURITY.md](SECURITY.md).
